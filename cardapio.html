@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cardápio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Início</a>
+  <a href="sobre.html">Sobre</a>
+  <a href="cardapio.html">Cardápio</a>
+  <a href="novidades.html">Novidades</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+<header>
+  <h1>Cardápio</h1>
+  <p>As melhores comidas</p>
+</header>
+
+<section>
+  <h2>Nosso Cardápio</h2>
+
+  <div class="cards">
+
+    <!-- Comida -->
+   <div class="card" onclick="verProduto('Arroz, Feijão e Frango - R$15')">🍛 Prato Feito</div>
+    <div class="card" onclick="verProduto('Strogonoff - R$22')">🍲 Strogonoff</div>
+    <div class="card" onclick="verProduto('Macarrão - R$18')">🍝 Macarrão</div>
+    <div class="card" onclick="verProduto('Feijoada - R$25')">🥘 Feijoada</div>
+
+    <!-- Lanches -->
+    <div class="card" onclick="verProduto('Hambúrguer - R$20')">🍔 Hambúrguer</div>
+    <div class="card" onclick="verProduto('X-Bacon - R$23')">🥓 X-Bacon</div>
+    <div class="card" onclick="verProduto('Hot Dog - R$10')">🌭 Hot Dog</div>
+    <div class="card" onclick="verProduto('Batata Frita - R$12')">🍟 Batata Frita</div>
+
+    <!-- Pizzas -->
+    <div class="card" onclick="verProduto('Pizza Calabresa - R$30')">🍕 Calabresa</div>
+    <div class="card" onclick="verProduto('Pizza Frango - R$32')">🍕 Frango</div>
+    <div class="card" onclick="verProduto('Pizza 4 Queijos - R$35')">🧀 4 Queijos</div>
+
+    <!-- Bebidas -->
+    <div class="card" onclick="verProduto('Refrigerante - R$8')">🥤 Refrigerante</div>
+    <div class="card" onclick="verProduto('Suco Natural - R$7')">🧃 Suco</div>
+    <div class="card" onclick="verProduto('Água - R$5')">💧 Água</div>
+
+    <!-- Sobremesa -->
+    <div class="card" onclick="verProduto('Açaí - R$14')">🥣 Açaí</div>
+    <div class="card" onclick="verProduto('Sorvete - R$9')">🍦 Sorvete</div>
+    <div class="card" onclick="verProduto('Pudim - R$11')">🍮 Pudim</div>
+
+  </div>
+</section>
+
+<footer>© 2026 Sabor & Arte</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
